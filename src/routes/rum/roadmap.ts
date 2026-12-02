@@ -219,7 +219,7 @@ export const sessions: Session[] = [
     id: 6,
     title: 'Barbados',
     intro:
-      'Barbados is rum\'s birthplace and its center of balance: pot and column blended, nothing hidden, no added sugar. The intent is to recalibrate after two wild sessions and learn what "correct" tastes like, with Probitas showing how exciting restraint can be. Expect clean, honest rums that reward attention rather than demand it.',
+      "Barbados is rum's birthplace and its center of balance: pot and column blended, nothing hidden, no added sugar. The intent is to recalibrate after two wild sessions and learn what \"correct\" tastes like, with the Stade's Beach Vat showing how much character the island's oldest working distillery can still slip into a blend. Expect clean, honest rums that reward attention rather than demand it.",
     rums: [
       {
         name: 'Mount Gay Eclipse',
@@ -238,13 +238,13 @@ export const sessions: Session[] = [
           "Foursquare's filtered white rum spends three years in ex-bourbon casks before losing its color, and the age shows in the glass. The nose brims with banana, mango and raspberry over vanilla and light florals, while the palate balances sweet fruit and cream against black pepper, nutmeg and a hint of cardamom picked up from the oak. It finishes crisp and gently drying with spice outlasting the fruit. Arguably the benchmark daiquiri rum: clean like a white, but with real barrel-born depth underneath.",
       },
       {
-        name: 'Foursquare Probitas',
-        slug: 'foursquare-probitas',
+        name: "Stade's Beach Vat No 1",
+        slug: 'stades-beach-vat-no-1',
         category: 'special-lite',
         priceRange: '15 to 20',
-        note: 'Cult white blend with Hampden pot still in it.',
+        note: 'West Indies Rum Distillery, the funkier side of Barbados.',
         tastingNotes:
-          "A landmark collaboration marrying unaged Hampden pot-still rum from Jamaica with Foursquare's Coffey-still and two-year pot-still distillates, bottled unfiltered at 47%. The nose tumbles out tropical fruit and baking spice: overripe plantain, strawberry, pineapple and a creamy mascarpone note, with a polite dose of Jamaican funk humming underneath. The unfiltered texture carries grassy underripe mango, coconut oil and marzipan across the palate. Black pepper, allspice and grilled pineapple stretch through a long, flavorful finish. Complex enough to sip, but it makes one of the great modern daiquiris.",
+          "Stade's is the house label of the West Indies Rum Distillery, which has sat on the sand at Brighton Beach since 1893, and Beach Vat No 1 is its white rum: a pot and column blend rested for a few months in an old wooden vat by the sea and bottled at 43%. It is fruitier and funkier than the Barbados norm, with green mango, melon and fresh cane on the nose and a savory hint of green olive. The palate opens on tropical fruit with a little more punch than its neighbours, and the finish runs long on clove spice and a touch of dark chocolate.",
       },
     ],
   },
@@ -263,13 +263,13 @@ export const sessions: Session[] = [
           'This 75.5% behemoth blends rums from Guyana, Barbados, Trinidad and Jamaica, though the roasted demerara character clearly leads. Beneath the obvious alcoholic heat sit dense molasses, treacle, licorice and vanilla, with volleys of baking spice firing in the background. The finish is long, hot and woody, as one would expect from something at this strength. Not a sipper by any stretch: this is a mixer and float rum that brings dark, smoldering weight to punches and tiki drinks.',
       },
       {
-        name: "Gosling's Black Seal",
-        slug: 'goslings-black-seal',
-        category: 'value',
-        priceRange: '6 to 9',
-        note: "The Dark 'n' Stormy benchmark alongside the overproofs.",
+        name: "Gosling's 151",
+        slug: 'goslings-151',
+        category: 'interesting',
+        priceRange: '10 to 14',
+        note: 'Black Seal at full proof; the stand-in when Lemon Hart 151 is missing.',
         tastingNotes:
-          "Bermuda's famous black rum pours nearly opaque, and the nose leads with molasses, caramel and dried fruit dusted with allspice and clove. The palate is rich and almost creamy, moving from butterscotch and dark brown sugar into vanilla, licorice and baking spice. A warm, gently drying finish of caramelized sugar and herbal spice lingers longer than its 80 proof suggests. Bold and a touch sweet on its own, it truly comes alive under ginger beer — this is the rum the Dark 'n' Stormy was built around.",
+          "Gosling's bottles its Black Seal blend at 75.5% for floats, flames and Zombies, and the extra proof concentrates everything the 80 proof only hints at. The nose is intense and a little closed behind the alcohol, giving up dark brown sugar, molasses and a buttery caramel note with time. The palate is rich and burnt-sugar sweet, with treacle, vanilla, licorice and baking spice riding a long, hot wave. The burn lingers well into a dry, charred finish. A drop of water opens it considerably, but its natural home is a half-ounce on top of a tiki drink.",
       },
       {
         name: 'Worthy Park 109',
@@ -280,131 +280,21 @@ export const sessions: Session[] = [
           "A dark, navy-styled Jamaican bottled at a hefty 54.5%, all copper pot still from Worthy Park's own estate cane. The nose throws classic Jamaican funk — overripe banana, toasted sugar and pineapple — over molasses, oak and vanilla. On the palate it turns dense and dark: chocolate, licorice, toffee and caramel with tropical fruit flashing underneath and plenty of allspice heat. The finish is long and warming, leaving toasted oak, coffee grounds, baking spice and dried fruit. Borderline as a neat sipper but ferocious in a cocktail, where its ester-driven punch cuts through anything.",
       },
       {
-        name: "Wood's Old Navy (vintage)",
-        slug: 'woods-old-navy',
+        name: 'Lemon Hart English Proof',
+        slug: 'lemon-hart-english-proof',
         category: 'special-lite',
         priceRange: '15 to 20',
-        note: 'Discontinued bottling; drink it while it exists.',
+        note: 'Sold as Original One Hundred British Proof Reserve: Demerara between the 1824 and the 151.',
         tastingNotes:
-          "A venerable UK navy-style bottling of pot- and column-distilled Demerara rum from Guyana's Diamond Distillery, delivered at a proper 57%. The nose is dark and dense: licorice, molasses and coffee wrapped in thick caramel with cinnamon, clove and pepper. The palate follows with burnt sugar, muscovado and soft toffee, the spice building as it goes. It closes long and warm on dried fruit and lingering dark spice — an old-school, unsweetened introduction to the brooding Demerara style.",
+          "Lemon Hart's Original One Hundred British Proof Reserve is the Demerara blend at a full 100 British proof, 57.1%, a bottling made for the travel retail market that sits between the 80 proof original and the famous 151. It pours a rich copper, and the extra strength pushes caramel and oak out of the glass first, followed by toffee, molasses, cinnamon, clove and nutmeg, then prunes, dates and brown sugar. The palate is spicy and forceful, with canned apricot and candied dark fruit pushing through the heat while vanilla and dark brown sugar temper it. It finishes on glowing clove and cinnamon; an ice cube brings out butterscotch and treacle and makes it a far easier sip.",
       },
     ],
   },
   {
     id: 8,
-    title: 'Cuba',
-    intro:
-      "One brand name, two companies, one lawsuit spanning decades: Bacardi's Puerto Rican Havana Club against the real Cuban house. The intent is to taste the light, grassy Cuban style at three levels while drinking the story of rum's most famous feud. Expect delicacy rather than power, and a Selección de Maestros that quietly outclasses everything else on the table.",
-    rums: [
-      {
-        name: 'Havana Club PR Gold',
-        slug: 'havana-club-pr-gold',
-        category: 'value',
-        priceRange: '6 to 9',
-        note: "Bacardi's Puerto Rican Havana Club.",
-        tastingNotes:
-          "Bacardi's Puerto Rican claim to the Havana Club name is a light gold rum aged one to three years in oak. The nose keeps things simple: vanilla and brown sugar with faint fruit and a whisper of molasses and spice. The palate opens on those same vanilla-caramel tones before quick flickers of pineapple, dried papaya and raisin, with a touch of cinnamon and barrel char. Light-bodied and easy, it fades fairly fast with a slightly dry, grainy edge — a serviceable mixing gold rather than a contemplative pour.",
-      },
-      {
-        name: 'Havana Club Cuban Smoky',
-        slug: 'havana-club-cuban-smoky',
-        category: 'interesting',
-        priceRange: '6 to 9',
-        tastingNotes:
-          'An unusual Cuban experiment in which part of the blend rests in casks that previously held Islay malt whisky. The nose is light and balanced, with dried and tropical fruit drifting through a delicate curl of peat smoke and toasted oak. On the palate the smoke firms up against gentle sweetness, cocoa, caramel and molasses. It finishes elegant and dry, with soft smoke, oak and a lingering spiciness — a curiosity that rewards a simple neat pour or a single large cube.',
-      },
-      {
-        name: 'Havana Club Selección de Maestros',
-        slug: 'havana-club-seleccion-de-maestros',
-        category: 'special',
-        priceRange: '21 to 24',
-        tastingNotes:
-          "Cuba's maestros roneros hand-pick these casks, and the extra strength at 45% shows their confidence. The nose is lightly floral and generously fruity — apricot and peach over caramel, nuts, nutmeg and a nip of ginger. The palate is beautifully knit: crushed red berries and black cherry sprinkled with woody caramel, tobacco, vanilla and a whiff of smoke, sweet but never cloying. A long, dry, spiced finish of burnt caramel and oak leaves a faintly creamy impression. Smooth yet genuinely complex, it is one of the strongest arguments for the Cuban style.",
-      },
-    ],
-  },
-  {
-    id: 9,
-    title: 'Spanish style and solera',
-    intro:
-      "The Spanish style spans from bone dry to dessert sweet, and this session deliberately pours the extremes: Brugal's austere oak, Bacardi's odd rye cask experiment, then Diplomático's Venezuelan opulence. The intent is to form your own opinion on the sweetness debate that divides rum nerds. Expect smooth, approachable pours and a genuinely stark contrast between first and last.",
-    rums: [
-      {
-        name: 'Brugal Añejo',
-        slug: 'brugal-anejo',
-        category: 'value',
-        priceRange: '6 to 9',
-        note: 'The dry, oaky end of the spectrum.',
-        tastingNotes:
-          'A blend of Dominican rums aged two to five years in American white oak, and firmly in the dry camp. The nose is clean and restrained, offering light wood, vanilla and a subtle thread of chocolate. The palate is buttery in texture but dry in character, with oak firmly in charge over modest caramel and a tannic grip. It closes with moderate length on oak, spice and only a faint sweetness — less a dessert rum than a crisp, wood-driven workhorse that shines as a cocktail base.',
-      },
-      {
-        name: 'Bacardi Ocho Rye Cask',
-        slug: 'bacardi-ocho-rye-cask',
-        category: 'value',
-        priceRange: '6 to 9',
-        note: 'An unusual cask play from the biggest name in the style.',
-        tastingNotes:
-          "Bacardi's eight-year reserva takes a detour through American rye whiskey barrels, and the whiskey influence is unmistakable from the first sniff: gingerbread, maple sweetness, and vanilla custard laced with a peppery prickle. The palate opens on caramelized brown sugar and toasted vanilla before the rye casks assert themselves with clove, baking spice, young tobacco, and a gentle chili warmth. A medium-weight body carries it into a drying finish where oak smoke and a faint dark-chocolate bitterness linger. It's a spicier, edgier take on Ocho that holds up beautifully in an Old Fashioned yet stays polished enough to sip.",
-      },
-      {
-        name: 'Diplomático Mantuano',
-        slug: 'diplomatico-mantuano',
-        category: 'interesting',
-        priceRange: '10 to 14',
-        tastingNotes:
-          "Mantuano is Diplomatico's workhorse blend, aged up to eight years, and it leads with a classic Venezuelan nose of molasses, brown sugar, and soft vanilla over earthy oak and a whisper of allspice. The palate is silky and approachable, layering toffee and honeyed cane with orchard and dried fruit — think pear, fig, and apricot — plus a modest thread of spice. It closes drier than you'd expect from this house, with cocoa, cinnamon, and a hint of toasted coconut and coffee on a medium finish. Uncomplicated but generous, it's an easy sipper that really shines as a cocktail base.",
-      },
-      {
-        name: 'Diplomático Selección de Familia',
-        slug: 'diplomatico-seleccion-de-familia',
-        category: 'special',
-        priceRange: '21 to 24',
-        note: 'Venezuelan opulence against the dry openers.',
-        tastingNotes:
-          "The master blender's family selection, drawn from American oak, ex-bourbon, and ex-sherry casks and bottled at 43%, is a noticeably drier, more serious Diplomatico. The nose unfolds slowly: caramelized vanilla and orange zest first, then a dark procession of prunes, dates, figs, and blackened fruitcake with rolling tobacco and white pepper underneath. On the palate, ripe fruit and toffee ride up front while clove, cinnamon, and allspice build a firm oak-spice foundation beneath them. The finish is long and beautifully balanced, a brief tobacco-leaf astringency giving way to mingled fruit, oak, and sherried sweetness. It rewards slow, neat sipping far more than the sweeter entries in the range.",
-      },
-    ],
-  },
-  {
-    id: 10,
-    title: 'Cane juice oddities',
-    intro:
-      "This is the frontier session: cane spirits from outside the rum mainstream, made with wild fermentation and zero interest in convention. Cachaça gives you Brazil's baseline, then the two Paranubes pours take you to an Oaxacan mountain farm. Expect sour, lactic, vegetal flavors closer to mezcal culture than Caribbean rum, and the rarest liquid of the club in the Caña Morado.",
-    rums: [
-      {
-        name: 'Cachaça 51',
-        slug: 'cachaca-51',
-        category: 'value',
-        priceRange: '6 to 9',
-        tastingNotes:
-          "Brazil's ubiquitous supermarket cachaça is unaged, sugarcane-bright, and unapologetically rustic. The nose jumps with banana, green apple, and lemon-lime citrus over a grassy, faintly winey fresh-cane funk. The palate is sweet and simple — sugary cane and lemongrass with a floral, herbaceous streak and a flicker of spearmint — before a short, warm finish with a touch of raw heat. Nobody sips it neat in Pirassununga; muddle it with lime and sugar and it becomes exactly the caipirinha it was born to make.",
-      },
-      {
-        name: 'Paranubes',
-        slug: 'paranubes',
-        category: 'interesting',
-        priceRange: '15 to 20',
-        note: 'Oaxacan cane aguardiente, wild fermentation.',
-        tastingNotes:
-          "Wild-fermented from fresh-pressed cane juice in the cloud forests of Oaxaca's Sierra Mazateca, Paranubes tastes like no other cane spirit: the nose is startlingly savory, all brine, green olive, and pine resin over an intense burst of raw sugarcane. The palate turns sweeter and rounder than the nose suggests, moving from vivid grassy-vegetal cane into overripe tropical fruit with a saline undercurrent throughout. A silky texture carries it to a medium finish of fennel and fresh-cut grass. Funky enough to fascinate agricole lovers, yet smooth enough to sip — and it makes a wickedly good daiquiri.",
-      },
-      {
-        name: 'Paranubes Caña Morado',
-        slug: 'paranubes-cana-morado',
-        category: 'special',
-        priceRange: '25 to 29',
-        note: 'Purple cane varietal, genuinely rare.',
-        tastingNotes:
-          'A rare single-varietal release distilled entirely from purple cane, made only when a fermentation tank frees up at the palenque, so each batch is small and seasonal. It keeps the Paranubes signature — dry, saline, and savory, with olives, pine, and a vegetal tomato-vine edge over vibrant fresh cane — but the Morada cane adds an unexpected explosion of sweet cinnamon spice, like Big Red gum or fireball candy crackling over the maritime funk. At around 54% it sips surprisingly well, and that spice-and-brine combination is spectacular in a Mai Tai or Zombie.',
-      },
-    ],
-  },
-  {
-    id: 11,
     title: 'Japan and Asia splurge',
     intro:
-      'The purpose is to see what happens when rum leaves the Caribbean: Filipino mass-market charm, Indian tropical aging, and two Japanese cask stories. The Minoki against the Three Rivers is the heart of it, mizunara oak versus Jamaican distillate matured in Tokyo. Expect refinement and cask influence as the theme, and the second-highest bar tab of the club.',
+      'The purpose is to see what happens when rum leaves the Caribbean: Filipino mass-market charm, Indian tropical aging, and two Japanese cask stories. The Minoki against the Three Rivers is the heart of it, mizunara oak versus Jamaican distillate matured in Tokyo. Expect refinement and cask influence as the theme, then a hard left turn: the Caroni is here because half-price night made a 20-year-old pour from a closed Trinidad distillery too good to leave for the finale. That makes this the highest bar tab of the club.',
     rums: [
       {
         name: 'Tanduay Gold',
@@ -438,6 +328,134 @@ export const sessions: Session[] = [
         note: 'Jamaican distillate aged in Japan; pairs beautifully against the Minoki.',
         tastingNotes:
           "A single-cask joint bottling from The Whisky Agency and Tokyo's Three Rivers, distilled at Monymusk (Clarendon) in 2004 and bottled in 2021 at 52.4%. Published reviews of this exact cask are scarce, but its pedigree points to classic high-ester Monymusk character: overripe banana and bruised pineapple wrapped in varnishy Jamaican funk, with sixteen years of maturation layering in polished oak, dried fruit, and warm spice. Expect the cask-strength delivery to carry that ester intensity through a long, drying, fruit-and-oak finish. (Tasting description inferred from the distillery's documented profile rather than reviews of this specific release.)",
+      },
+      {
+        name: 'TBRC Caroni 20 Yo',
+        slug: 'tbrc-caroni-20',
+        category: 'special',
+        priceRange: '30+',
+        note: 'The bucket-list pour, pulled forward for half-price night. Caroni closed in 2002.',
+        tastingNotes:
+          "Two decades of age soften but never tame Caroni's signature industrial soul: the nose leads with tar, warm rubber, medicinal smoke, and linseed oil, yet underneath sits an improbable sweetness of blackcurrant jam, ripe banana, honey, and muscovado. The palate is dense and drying, layering molasses and vanilla cream over dried apricot, bitter licorice, chocolate-orange, coffee bean, and a savoury, almost gamey depth. It finishes long and smoky with black pepper and dried plum, the petrol note hanging in the air well after the sip. A time capsule from Trinidad's lost distillery — polarising, brooding, and unforgettable.",
+      },
+    ],
+  },
+  {
+    id: 9,
+    title: 'Cuba',
+    intro:
+      "One brand name, two companies, one lawsuit spanning decades: Bacardi's Puerto Rican Havana Club against the real Cuban house. The intent is to taste the light, grassy Cuban style at three levels while drinking the story of rum's most famous feud. Expect delicacy rather than power, and a Selección de Maestros that quietly outclasses everything else on the table.",
+    rums: [
+      {
+        name: 'Havana Club PR Gold',
+        slug: 'havana-club-pr-gold',
+        category: 'value',
+        priceRange: '6 to 9',
+        note: "Bacardi's Puerto Rican Havana Club.",
+        tastingNotes:
+          "Bacardi's Puerto Rican claim to the Havana Club name is a light gold rum aged one to three years in oak. The nose keeps things simple: vanilla and brown sugar with faint fruit and a whisper of molasses and spice. The palate opens on those same vanilla-caramel tones before quick flickers of pineapple, dried papaya and raisin, with a touch of cinnamon and barrel char. Light-bodied and easy, it fades fairly fast with a slightly dry, grainy edge — a serviceable mixing gold rather than a contemplative pour.",
+      },
+      {
+        name: 'Havana Club Cuban Smoky',
+        slug: 'havana-club-cuban-smoky',
+        category: 'interesting',
+        priceRange: '6 to 9',
+        tastingNotes:
+          'An unusual Cuban experiment in which part of the blend rests in casks that previously held Islay malt whisky. The nose is light and balanced, with dried and tropical fruit drifting through a delicate curl of peat smoke and toasted oak. On the palate the smoke firms up against gentle sweetness, cocoa, caramel and molasses. It finishes elegant and dry, with soft smoke, oak and a lingering spiciness — a curiosity that rewards a simple neat pour or a single large cube.',
+      },
+      {
+        name: 'Havana Club Selección de Maestros',
+        slug: 'havana-club-seleccion-de-maestros',
+        category: 'special',
+        priceRange: '21 to 24',
+        tastingNotes:
+          "Cuba's maestros roneros hand-pick these casks, and the extra strength at 45% shows their confidence. The nose is lightly floral and generously fruity — apricot and peach over caramel, nuts, nutmeg and a nip of ginger. The palate is beautifully knit: crushed red berries and black cherry sprinkled with woody caramel, tobacco, vanilla and a whiff of smoke, sweet but never cloying. A long, dry, spiced finish of burnt caramel and oak leaves a faintly creamy impression. Smooth yet genuinely complex, it is one of the strongest arguments for the Cuban style.",
+      },
+    ],
+  },
+  {
+    id: 10,
+    title: 'Spanish style and solera',
+    intro:
+      "The Spanish style spans from bone dry to dessert sweet, and this session deliberately pours the extremes: Brugal's austere oak, Bacardi's odd rye cask experiment, Angostura's light Trinidad column blend as the outlier from an English island, then Diplomático's Venezuelan opulence. The intent is to form your own opinion on the sweetness debate that divides rum nerds. Expect smooth, approachable pours and a genuinely stark contrast between first and last.",
+    rums: [
+      {
+        name: 'Brugal Añejo',
+        slug: 'brugal-anejo',
+        category: 'value',
+        priceRange: '6 to 9',
+        note: 'The dry, oaky end of the spectrum.',
+        tastingNotes:
+          'A blend of Dominican rums aged two to five years in American white oak, and firmly in the dry camp. The nose is clean and restrained, offering light wood, vanilla and a subtle thread of chocolate. The palate is buttery in texture but dry in character, with oak firmly in charge over modest caramel and a tannic grip. It closes with moderate length on oak, spice and only a faint sweetness — less a dessert rum than a crisp, wood-driven workhorse that shines as a cocktail base.',
+      },
+      {
+        name: 'Bacardi Ocho Rye Cask',
+        slug: 'bacardi-ocho-rye-cask',
+        category: 'value',
+        priceRange: '6 to 9',
+        note: 'An unusual cask play from the biggest name in the style.',
+        tastingNotes:
+          "Bacardi's eight-year reserva takes a detour through American rye whiskey barrels, and the whiskey influence is unmistakable from the first sniff: gingerbread, maple sweetness, and vanilla custard laced with a peppery prickle. The palate opens on caramelized brown sugar and toasted vanilla before the rye casks assert themselves with clove, baking spice, young tobacco, and a gentle chili warmth. A medium-weight body carries it into a drying finish where oak smoke and a faint dark-chocolate bitterness linger. It's a spicier, edgier take on Ocho that holds up beautifully in an Old Fashioned yet stays polished enough to sip.",
+      },
+      {
+        name: 'Angostura 5 Yo',
+        slug: 'angostura-5',
+        category: 'value',
+        priceRange: '6 to 9',
+        note: 'Light Trinidad column rum; the English-island outlier in a Spanish-style lineup.',
+        tastingNotes:
+          "Trinidad's House of Angostura ages this light, column-distilled molasses rum for at least five years in bourbon oak and bottles it at 40%. The nose is bright and gently woody, with coconut, caramel, lemon and a little vanilla. The palate is soft and delicate, with brûlée sugar and buttery vanilla drifting toward chocolate alongside mango and banana. It finishes quickly, lightly spiced with a sweet buttery fade. An easy, clean pour that shows the light Trinidad style at the opposite pole from the Caroni.",
+      },
+      {
+        name: 'Diplomático Mantuano',
+        slug: 'diplomatico-mantuano',
+        category: 'interesting',
+        priceRange: '10 to 14',
+        tastingNotes:
+          "Mantuano is Diplomatico's workhorse blend, aged up to eight years, and it leads with a classic Venezuelan nose of molasses, brown sugar, and soft vanilla over earthy oak and a whisper of allspice. The palate is silky and approachable, layering toffee and honeyed cane with orchard and dried fruit — think pear, fig, and apricot — plus a modest thread of spice. It closes drier than you'd expect from this house, with cocoa, cinnamon, and a hint of toasted coconut and coffee on a medium finish. Uncomplicated but generous, it's an easy sipper that really shines as a cocktail base.",
+      },
+      {
+        name: 'Diplomático Selección de Familia',
+        slug: 'diplomatico-seleccion-de-familia',
+        category: 'special',
+        priceRange: '21 to 24',
+        note: 'Venezuelan opulence against the dry openers.',
+        tastingNotes:
+          "The master blender's family selection, drawn from American oak, ex-bourbon, and ex-sherry casks and bottled at 43%, is a noticeably drier, more serious Diplomatico. The nose unfolds slowly: caramelized vanilla and orange zest first, then a dark procession of prunes, dates, figs, and blackened fruitcake with rolling tobacco and white pepper underneath. On the palate, ripe fruit and toffee ride up front while clove, cinnamon, and allspice build a firm oak-spice foundation beneath them. The finish is long and beautifully balanced, a brief tobacco-leaf astringency giving way to mingled fruit, oak, and sherried sweetness. It rewards slow, neat sipping far more than the sweeter entries in the range.",
+      },
+    ],
+  },
+  {
+    id: 11,
+    title: 'Cane juice oddities',
+    intro:
+      "This is the frontier session: cane spirits from outside the rum mainstream, made with wild fermentation and zero interest in convention. Cachaça gives you Brazil's baseline, then Paranubes takes you to an Oaxacan mountain farm, and Clairin Le Rocher circles back to Haiti for the one clairin the splurge session left out. Expect sour, lactic, vegetal flavors closer to mezcal culture than Caribbean rum, and a smoky closer that ties this session back to session 5.",
+    rums: [
+      {
+        name: 'Cachaça 51',
+        slug: 'cachaca-51',
+        category: 'value',
+        priceRange: '6 to 9',
+        tastingNotes:
+          "Brazil's ubiquitous supermarket cachaça is unaged, sugarcane-bright, and unapologetically rustic. The nose jumps with banana, green apple, and lemon-lime citrus over a grassy, faintly winey fresh-cane funk. The palate is sweet and simple — sugary cane and lemongrass with a floral, herbaceous streak and a flicker of spearmint — before a short, warm finish with a touch of raw heat. Nobody sips it neat in Pirassununga; muddle it with lime and sugar and it becomes exactly the caipirinha it was born to make.",
+      },
+      {
+        name: 'Paranubes',
+        slug: 'paranubes',
+        category: 'interesting',
+        priceRange: '15 to 20',
+        note: 'Oaxacan cane aguardiente, wild fermentation.',
+        tastingNotes:
+          "Wild-fermented from fresh-pressed cane juice in the cloud forests of Oaxaca's Sierra Mazateca, Paranubes tastes like no other cane spirit: the nose is startlingly savory, all brine, green olive, and pine resin over an intense burst of raw sugarcane. The palate turns sweeter and rounder than the nose suggests, moving from vivid grassy-vegetal cane into overripe tropical fruit with a saline undercurrent throughout. A silky texture carries it to a medium finish of fennel and fresh-cut grass. Funky enough to fascinate agricole lovers, yet smooth enough to sip — and it makes a wickedly good daiquiri.",
+      },
+      {
+        name: 'Clairin Le Rocher',
+        slug: 'clairin-le-rocher',
+        category: 'special',
+        priceRange: '25 to 29',
+        note: 'Back to Haiti: cane syrup clairin with a smoky streak.',
+        tastingNotes:
+          "Bethel Romelus makes Le Rocher at Pignon in Haiti's central plateau, and it breaks from the other clairins in two ways: it is fermented from cane syrup rather than fresh juice, and a share of the previous run's vinasse goes back into the vats, much like Jamaican dunder. The nose is smoky and savory, with grilled pineapple, olive brine and a waft of woodsmoke over cooked cane. The palate is fuller and rounder than Sajous, with caramelized cane, ripe banana and black pepper against a mezcal-like smokiness. It finishes long, dry and gently smoky. The bridge between clairin's wildness and Jamaica's funk.",
       },
     ],
   },
@@ -475,43 +493,63 @@ export const sessions: Session[] = [
   },
   {
     id: 13,
-    title: 'Pacific islands',
+    title: 'Agricole II, J.M and the other islands',
     intro:
-      'A geography session: Fiji\'s surprisingly funky distillate, Hawaii\'s young craft scene, and a serious indy-bottled South Pacific cask. The intent is to test whether "island character" survives across an ocean of distance from the Caribbean. Expect variety over coherence, and the Bira! to be the sleeper of the whole roadmap.',
+      "Session 4 turned out to be the favourite, so this is the return trip. The heart of it is Rhum J.M at three ages: the Blanc you already know, then the Gold after a year in oak and a single batch vintage after five. Clément's blanc opens as the baseline, and the Bira! closes by leaving Martinique altogether for Marie-Galante. Expect the same grassy cane you loved in session 4, now traced through barrel time and across islands.",
     rums: [
       {
-        name: 'Plantation Isle of Fiji',
-        slug: 'plantation-isle-of-fiji',
+        name: 'Clément Blanc',
+        slug: 'clement-blanc',
         category: 'value',
         priceRange: '10 to 14',
+        note: 'The Martinique baseline before the J.M pours.',
         tastingNotes:
-          'Fijian pot and column still rum aged a few years in the tropics before a finishing rest in French oak at Maison Ferrand. The nose is loud and cheerful: tropical fruit, unripe banana, and nutmeg tangled up with a green, vegetal funk that almost reads as agricole. The palate starts lighter than expected, with brown sugar and boozy melon giving way to honey, caramelized pineapple, vanilla custard, and an oddly charming charred-marshmallow note. A patient finish stretches the toasted sweetness out over lingering tropical fruit and a light dusting of nutmeg and allspice.',
+          "Clément's standard unaged agricole, long sold as Première Canne and now labelled simply Rhum Blanc Agricole, is the gentler of the house's two whites at 40%. The nose is soft and floral rather than aggressively grassy: fruit blossom, yellow apple, citrus and greengage over fresh cane and a mineral edge. The palate brings unrefined sugar, black tea and a faint cocoa bitterness with fresh-cut grass through the middle. It finishes clean and lightly spicy, a polite baseline to measure the J.M pours against.",
       },
       {
-        name: 'Koloa Dark',
-        slug: 'koloa-dark',
+        name: 'Rhum J.M. Gold',
+        slug: 'rhum-jm-gold',
         category: 'interesting',
         priceRange: '15 to 20',
-        note: 'Hawaii.',
+        note: 'The Blanc after a year in oak.',
         tastingNotes:
-          "Kaua'i's small-batch dark rum, distilled from Hawaiian cane sugar and mountain rainwater, is really a dessert-leaning vanilla showcase. The nose pours out vanilla, semi-sweet chocolate, and caramel with a final flourish of espresso, and the palate follows suit: plush, sweet, and vanilla-driven with mocha and gentle spice rather than the heavy molasses attack of many dark rums. It stays easygoing through a soft, lightly spiced finish; those who like their rum dry may find it candied, but it is an effortless crowd-pleaser over ice or in a mai tai.",
+          "J.M's Élevé Sous Bois spends about twelve months in re-charred bourbon barrels, just enough to tint it gold while leaving it the closest of the aged range to the Blanc. Rich sugarcane still leads the nose, joined by gingerbread, vanilla and hazelnut. The palate keeps the grassy, vegetal edge and adds honey, citrus and banana before clove, cocoa and black pepper arrive from the oak. It finishes warm and spicy. Tasted after the Blanc, it shows exactly what one year of wood does to that cane.",
       },
       {
-        name: 'Bira! South Pacific 12 Yo',
-        slug: 'bira-south-pacific-12',
+        name: 'Rhum J.M. Single Batch 2015',
+        slug: 'rhum-jm-single-batch-2015',
+        category: 'special',
+        priceRange: '25 to 29',
+        note: 'One vintage, five years in oak: the top of the J.M ladder.',
+        tastingNotes:
+          'A single vintage AOC agricole from the 2015 harvest at Macouba, on the slopes of Mount Pelée, aged a little over five years and bottled at 48% in a run of a few hundred bottles. The nose is sweet and spiced: baking spice, marshmallow, caramel and vanilla. The palate turns markedly woody, with tobacco, black tea and a whisky-like oak grip that some tasters find heavy at first and that opens with air. Set beside the Gold, it is the same cane with five times the barrel.',
+      },
+      {
+        name: 'Bira! Marie-Galante 6 Yo',
+        slug: 'bira-marie-galante-6',
         category: 'special',
         priceRange: '30+',
+        note: 'Off Martinique entirely: Père Labat distillate aged in Cognac casks.',
         tastingNotes:
-          "A Canadian independent bottling of pot-still rum distilled at Fiji's South Pacific Distilleries in 2008, tropically aged in ex-bourbon casks and bottled at a muscular 55% from a nine-barrel blend. The nose mingles honey and molasses with nutmeg, cinnamon, florals, and a distinctly medicinal, briny edge that announces this is no gentle island pour. The palate delivers rich pineapple and banana against tar, rubber, and sea brine, with oak and roasted notes holding the wilder elements in check. It winds down with citrus, lingering spice, and drying oak, rewarding drinkers who enjoy a funky, characterful Pacific rum at full throttle.",
+          "A Canadian independent bottling of cane juice rhum distilled on a column still in March 2017 at Distillerie Poisson, the home of Père Labat on Marie-Galante, then aged six years in ex-Cognac casks in Europe and bottled at cask strength in the high fifties. Expect Marie-Galante's fuller, earthier take on agricole: cooked cane, ripe tropical fruit and a briny, vegetal streak, with dried fruit and soft oak spice from the Cognac wood and a long, warming finish. (Tasting description inferred from the distillery's documented profile rather than reviews of this specific release.)",
       },
     ],
   },
   {
     id: 14,
-    title: 'Jamaica II, aged and refined',
+    title: 'Finale: Jamaica II, aged and refined',
     intro:
-      "The bookend to session 2: the same island's funk, now tamed by age and blending instead of shouted at full proof. The intent is to measure how far your palate has come, since the esters you had to learn to identify early on should now read as familiar friends inside the Appleton 21. Expect polish, oak, and orange peel where session 2 gave you banana and brine.",
+      "The closing session is the bookend to session 2: the same island's funk, now tamed by age and blending instead of shouted at full proof. Screech opens it with a wink of Canadian content made from Jamaican distillate, and Coruba pours the old dark style. The Appleton 21 is the measure of how far your palate has come, since the esters you had to learn to identify early on should now read as familiar friends. Expect polish, oak, and orange peel where session 2 gave you banana and brine, and a toast-worthy mood.",
     rums: [
+      {
+        name: 'Newfoundland Screech',
+        slug: 'newfoundland-screech',
+        category: 'value',
+        priceRange: '6 to 9',
+        note: 'Mandatory Canadian content, made from Jamaican distillate.',
+        tastingNotes:
+          "Newfoundland's famous initiation rum is Jamaican distillate bottled in Canada, and the island heritage shows: burnt sugar, caramel, and a slightly funky, charry edge on the nose. The palate is straightforward molasses and brown sugar with flashes of banana and orange peel, some woody grip, and a finish that carries a bit of honest heat. More a cheerful mixer and ceremonial dram (kiss the cod, drink the Screech) than a sipper, but smoother than its reputation suggests.",
+      },
       {
         name: 'Coruba Jamaica Rum',
         slug: 'coruba',
@@ -522,55 +560,12 @@ export const sessions: Session[] = [
           "A jet-black Jamaican blender's rum where molasses does most of the talking: the nose piles burnt sugar and treacle over ripe banana, baking spice, and a whiff of leather. The palate is thick and faintly oily, moving from blackstrap and brown sugar into clove, raisin, and a touch of orange peel, with a warm, molasses-sweet finish edged with pepper. Built more for dark tiki drinks and rum-and-cokes than solo sipping, but honest and characterful for the price.",
       },
       {
-        name: 'Rum Bar Gold',
-        slug: 'rum-bar-gold',
-        category: 'interesting',
-        priceRange: '10 to 14',
-        tastingNotes:
-          "Worthy Park's entry pot-still gold, four years in ex-Jack Daniel's barrels, and it leads with banana in every form — fresh, overripe, and baked into bread — alongside stewed apple, canned pineapple, and a dab of marmalade. The palate keeps the fruit up front while the oak folds in vanilla and a treacly sweetness, with black tea and gentle spice keeping it from getting sugary. At 40% it stays friendly enough to sip yet punchy enough to carry a daiquiri.",
-      },
-      {
         name: 'Appleton 21 Yo',
         slug: 'appleton-21',
         category: 'special',
         priceRange: '30+',
         tastingNotes:
           "One of the benchmark long-aged Jamaicans, and it wears its two-plus decades of tropical ageing with unusual grace. The nose is layered rather than loud: candied orange peel, vanilla and sandalwood from the barrel, nutmeg, coffee, and a thread of cocoa. The palate arrives oily and bright, with a pastry-like richness — crème brûlée, turbinado sugar, toasted walnut — that never tips into actual sweetness, the estate's pot-still character humming quietly underneath. It dries out elegantly toward the close, leaving a long finish of oak, stone fruit, brown sugar, and a wisp of tobacco. A contemplative sipper that rewards patience and a splash-free glass.",
-      },
-    ],
-  },
-  {
-    id: 15,
-    title: 'Finale, lost distilleries and history',
-    intro:
-      "The closing session is about rum you can only drink, never rebuy: a recreation of the Royal Navy's actual blending stock, and 20-year-old spirit from Caroni, a distillery that no longer exists. Screech opens it with a wink of Canadian content. Expect petrol and dark magic from the Caroni, a toast-worthy mood, and the best story you'll tell about the whole club.",
-    rums: [
-      {
-        name: 'Newfoundland Screech',
-        slug: 'newfoundland-screech',
-        category: 'value',
-        priceRange: '6 to 9',
-        note: 'Mandatory Canadian content to close it out.',
-        tastingNotes:
-          "Newfoundland's famous initiation rum is Jamaican distillate bottled in Canada, and the island heritage shows: burnt sugar, caramel, and a slightly funky, charry edge on the nose. The palate is straightforward molasses and brown sugar with flashes of banana and orange peel, some woody grip, and a finish that carries a bit of honest heat. More a cheerful mixer and ceremonial dram (kiss the cod, drink the Screech) than a sipper, but smoother than its reputation suggests.",
-      },
-      {
-        name: 'Black Tot Historic Solera',
-        slug: 'black-tot-historic-solera',
-        category: 'special',
-        priceRange: '25 to 29',
-        note: 'Built around actual Royal Navy blending stock.',
-        tastingNotes:
-          "Elixir Distillers' tribute to navy-rum tradition runs Guyana and Barbados stock with a dash of high-ester Jamaican pot still through a three-tier solera built on sherry-seasoned bourbon casks, and the PX influence is unmistakable. The nose is all dark indulgence — figs, plums, chocolate fudge, coffee, and orange peel with a curl of tobacco. The palate opens on toffee and sherried sweetness before darker fruit, roasted nuts, and a firm grip of oak spice push back, keeping the richness from cloying. A velvety, dessert-leaning navy rum at 46.2% that works neat or in a serious Old Fashioned.",
-      },
-      {
-        name: 'TBRC Caroni 20 Yo',
-        slug: 'tbrc-caroni-20',
-        category: 'special',
-        priceRange: '30+',
-        note: 'The bucket-list pour. Caroni closed in 2002.',
-        tastingNotes:
-          "Two decades of age soften but never tame Caroni's signature industrial soul: the nose leads with tar, warm rubber, medicinal smoke, and linseed oil, yet underneath sits an improbable sweetness of blackcurrant jam, ripe banana, honey, and muscovado. The palate is dense and drying, layering molasses and vanilla cream over dried apricot, bitter licorice, chocolate-orange, coffee bean, and a savoury, almost gamey depth. It finishes long and smoky with black pepper and dried plum, the petrol note hanging in the air well after the sip. A time capsule from Trinidad's lost distillery — polarising, brooding, and unforgettable.",
       },
     ],
   },
