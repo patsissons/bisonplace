@@ -28,8 +28,8 @@
   "colors": {
     "bison": {
       "theme": {
-        "fg": "#FFF",
-        "bg": "#2E4F6B"
+        "fg": "#67FCF6",
+        "bg": "#D61F7A"
       }
     }
   }
