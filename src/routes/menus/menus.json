@@ -15,6 +15,10 @@
     },
     "2026W": {
       "sheet": true
+    },
+    "2027W": {
+      "path": "2027W.jpeg",
+      "sheetPath": "2027W-sheet.jpeg"
     }
   },
   "current": null,
