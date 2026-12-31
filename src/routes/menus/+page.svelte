@@ -1,19 +1,16 @@
 <script lang="ts">
   import { page } from '$app/stores'
   import { onMount } from 'svelte'
-  import data from './menus.json'
+  import {
+    defaultMenuId,
+    menuById,
+    menuIds,
+    menuName,
+    menuPath,
+    menuSheetPath,
+    type MenuId,
+  } from './menus'
 
-  type Menu = {
-    fg?: string
-    bg?: string
-    name?: string
-    path?: string
-    sheetPath?: string
-    sheet?: boolean
-  }
-  type MenuId = keyof typeof data.menus
-
-  const menuIds = Object.keys(data.menus).sort().reverse() as MenuId[]
   let selectedMenuId: MenuId | undefined
 
   $: selectedMenu = selectedMenuId ? menuById(selectedMenuId) : undefined
@@ -25,35 +22,11 @@
     selectedMenuId = $page.url.hash.slice(1) as MenuId
   }
 
-  function menuById(id: MenuId) {
-    return data.menus[id] as Menu
-  }
-
   onMount(() => {
     if (!selectedMenuId) {
-      selectedMenuId = (data.current || menuIds[0]) as MenuId
+      selectedMenuId = defaultMenuId
     }
   })
-
-  function menuName(menuId: MenuId) {
-    const menu = menuById(menuId)
-    if (menu.name) return menu.name
-
-    const m = /^(\d+)([WS])$/.exec(menuId)
-    if (!m) return menuId
-
-    return `${m[1]} ${menuSuffix(m[2])}`
-
-    function menuSuffix(suffix: string) {
-      switch (suffix) {
-        case 'S':
-          return 'Summer'
-        case 'W':
-        default:
-          return 'Winter'
-      }
-    }
-  }
 </script>
 
 <section
@@ -79,11 +52,9 @@
   </nav>
   {#key selectedMenuId}
     <div class="place-content-center px-2 h-full overflow-y-auto">
-      {#if selectedMenu}
-        {@const selectedMenuPath = selectedMenu.path || `${selectedMenuId}.png`}
-        {@const selectedMenuSheetPath = selectedMenu.sheet
-          ? `${selectedMenuId}-sheet.png`
-          : selectedMenu.sheetPath}
+      {#if selectedMenu && selectedMenuId}
+        {@const selectedMenuPath = menuPath(selectedMenuId)}
+        {@const selectedMenuSheetPath = menuSheetPath(selectedMenuId)}
 
         {#if selectedMenuSheetPath}
           <div class="relative">

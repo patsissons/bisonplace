@@ -1,6 +1,8 @@
 <script lang="ts">
   import { page } from '$app/stores'
   import '$lib/styles/app.css'
+  import { pageMeta, siteName, siteUrl, socialCard } from './site'
+  import { theme } from './menus/menus'
 
   const pages = [
     { href: '/', label: 'Home' },
@@ -12,7 +14,35 @@
   // see: https://github.com/sveltejs/eslint-plugin-svelte/issues/652
   // eslint-disable-next-line svelte/valid-compile
   $: footerLinks = pages.filter(({ href }) => href !== $page.route.id)
+
+  // eslint-disable-next-line svelte/valid-compile
+  $: meta = pageMeta[$page.route.id ?? '/'] ?? pageMeta['/']
+  $: url = `${siteUrl}${meta.path === '/' ? '' : meta.path}`
+  $: image = `${siteUrl}${socialCard.path(meta.slug)}`
 </script>
+
+<svelte:head>
+  <title>{meta.title}</title>
+  <meta name="description" content={meta.description} />
+  <meta name="theme-color" content={theme.bg} />
+  <link rel="canonical" href={url} />
+  <meta property="og:url" content={url} />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={meta.title} />
+  <meta property="og:site_name" content={siteName} />
+  <meta property="og:description" content={meta.description} />
+  <meta property="og:image" content={image} />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content={String(socialCard.width)} />
+  <meta property="og:image:height" content={String(socialCard.height)} />
+  <meta property="og:image:alt" content={meta.imageAlt} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@patsissons" />
+  <meta name="twitter:title" content={meta.title} />
+  <meta name="twitter:description" content={meta.description} />
+  <meta name="twitter:image" content={image} />
+  <meta name="twitter:image:alt" content={meta.imageAlt} />
+</svelte:head>
 
 <div
   class="h-[100dvh] min-w-[320px] bg-[radial-gradient(circle_at_center,var(--tw-gradient-stops))] from-bison-theme-bg/50 from-25% to-bison-theme-fg/50"
